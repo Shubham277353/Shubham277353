@@ -3,13 +3,13 @@
 🌱 Aspiring **Full Stack Web Developer**  
 💻 Learning **JavaScript**, **React**, and practicing **DSA**  
 🚀 Passionate about building cool projects & growing daily  
-📚 BCA Student @ IGNOU | From Delhi, India
+📚 MCA Student @ GGSIPU | From Delhi, India
 
 ---
 
 ## 🔧 Technologies I'm Working With
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Future technologies:** Node.js, Express, MongoDB
+- **Frontend:** HTML, CSS, JavaScript
+- **Future technologies:** React, Node.js, Express, MongoDB
 - **Tools:** Git, GitHub, VS Code
 
 ---

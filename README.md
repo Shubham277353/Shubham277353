@@ -30,7 +30,4 @@ An enthusiastic MCA student from Delhi, India, passionate about building robust 
 
 ---
 
-## 🤝 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shubham-bhandari-389036356)
-
 > _“Consistency is what turns beginners into pros.”_ 🔥

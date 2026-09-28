@@ -40,11 +40,11 @@ Currently learning and building with JavaScript, React, Node.js, Express, and Po
 
 ## 🚀 Projects
 
-- 🎬 [Movie Store](https://github.com/Shubham277353/Inventory-Application) — Node.js, Express, PostgreSQL, EJS, Tailwind CSS
-- 🛒 [DaLimit — Shopping Cart](YOUR_GITHUB_REPO_LINK) — React, React Router, Vite, Tailwind CSS
-- 🐉 [DBZ Memory Card Game](YOUR_GITHUB_REPO_LINK) — React, JavaScript, Vite
-- 📄 [CV Maker](YOUR_GITHUB_REPO_LINK) — React, JavaScript, Vite
-- ✅ [Do-To-Doo](YOUR_GITHUB_REPO_LINK) — HTML, CSS, JavaScript, Webpack
+- 🎬 [Movie Store](https://github.com/Shubham277353/Movie_store.git) — Node.js, Express, PostgreSQL, EJS, Tailwind CSS
+- 🛒 [DaLimit — Shopping Cart](https://github.com/Shubham277353/Shopping-Cart.git) — React, React Router, Vite, Tailwind CSS
+- 🐉 [DBZ Memory Card Game](https://github.com/Shubham277353/Memory-flip.git) — React, JavaScript, Vite
+- 📄 [CV Maker](https://github.com/Shubham277353/cv-application.git) — React, JavaScript, Vite
+- ✅ [Do-To-Doo]([YOUR_GITHUB_REPO_LINK](https://github.com/Shubham277353/Do-to-Dooo.git)) — HTML, CSS, JavaScript, Webpack
 
 ---
 

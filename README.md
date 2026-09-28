@@ -44,7 +44,7 @@ Currently learning and building with JavaScript, React, Node.js, Express, and Po
 - 🛒 [DaLimit — Shopping Cart](https://github.com/Shubham277353/Shopping-Cart.git) — React, React Router, Vite, Tailwind CSS
 - 🐉 [DBZ Memory Card Game](https://github.com/Shubham277353/Memory-flip.git) — React, JavaScript, Vite
 - 📄 [CV Maker](https://github.com/Shubham277353/cv-application.git) — React, JavaScript, Vite
-- ✅ [Do-To-Doo]([YOUR_GITHUB_REPO_LINK](https://github.com/Shubham277353/Do-to-Dooo.git)) — HTML, CSS, JavaScript, Webpack
+- ✅ [Do-To-Doo](https://github.com/Shubham277353/Do-to-Dooo.git) — HTML, CSS, JavaScript, Webpack
 
 ---
 
